@@ -1,0 +1,123 @@
+{
+    "company": "AB InBev",
+    "own_brands": [
+        {
+            "brand": "Budweiser",
+            "skus": [
+                "Budweiser Premium 500ml Can",
+                "Budweiser Premium 650ml Bottle",
+                "Budweiser 0.0"
+            ]
+        },
+        {
+            "brand": "Budweiser Magnum",
+            "skus": [
+                "Budweiser Magnum 500ml Can",
+                "Budweiser Magnum 650ml Bottle"
+            ]
+        },
+        {
+            "brand": "Corona",
+            "skus": [
+                "Corona Extra 330ml Bottle",
+                "Corona 6-Pack"
+            ]
+        },
+        {
+            "brand": "Hoegaarden",
+            "skus": [
+                "Hoegaarden Witbier 330ml Bottle",
+                "Hoegaarden 500ml Can"
+            ]
+        },
+        {
+            "brand": "Stella Artois",
+            "skus": [
+                "Stella Artois 330ml Bottle"
+            ]
+        },
+        {
+            "brand": "Beck's Ice",
+            "skus": [
+                "Beck's Ice 500ml Can",
+                "Beck's Ice 650ml Bottle"
+            ]
+        },
+        {
+            "brand": "Haywards 5000",
+            "skus": [
+                "Haywards 5000 500ml Can",
+                "Haywards 5000 650ml Bottle"
+            ]
+        },
+        {
+            "brand": "Knockout",
+            "skus": [
+                "Knockout Strong 650ml Bottle"
+            ]
+        }
+    ],
+    "competitor_brands": [
+        {
+            "brand": "Heineken",
+            "owner": "Heineken / UBL",
+            "skus": [
+                "Heineken Original 330ml",
+                "Heineken 500ml Can",
+                "Heineken Silver"
+            ]
+        },
+        {
+            "brand": "Kingfisher",
+            "owner": "Heineken / UBL",
+            "skus": [
+                "Kingfisher Premium",
+                "Kingfisher Strong",
+                "Kingfisher Ultra"
+            ]
+        },
+        {
+            "brand": "Carlsberg",
+            "owner": "Carlsberg Group",
+            "skus": [
+                "Carlsberg Smooth",
+                "Carlsberg Elephant"
+            ]
+        },
+        {
+            "brand": "Tuborg",
+            "owner": "Carlsberg Group",
+            "skus": [
+                "Tuborg Green",
+                "Tuborg Strong"
+            ]
+        },
+        {
+            "brand": "Bira 91",
+            "owner": "B9 Beverages",
+            "skus": [
+                "Bira 91 White",
+                "Bira 91 Blonde",
+                "Bira 91 Boom"
+            ]
+        }
+    ],
+    "outlets": {
+        "OUTLET-BLR-001": {
+            "name": "Tonique Spirits Indiranagar",
+            "city": "Bengaluru",
+            "channel": "Modern Trade",
+            "lat": 12.9716,
+            "lon": 77.6412,
+            "has_abinbev_branded_cooler": true
+        },
+        "OUTLET-BLR-002": {
+            "name": "Drops Total Spirits Koramangala",
+            "city": "Bengaluru",
+            "channel": "Modern Trade",
+            "lat": 12.9352,
+            "lon": 77.6245,
+            "has_abinbev_branded_cooler": true
+        }
+    }
+}
