@@ -1,0 +1,10 @@
+opencv-python-headless
+pillow
+pydantic
+python-dotenv
+ultralytics
+google-genai
+fastapi
+uvicorn
+python-multipart
+streamlit
