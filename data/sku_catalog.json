@@ -3,9 +3,14 @@
     "own_brands": [
         {
             "brand": "Budweiser",
+            "aliases": [
+                "Anheuser-Busch Bud",
+                "Bud"
+            ],
             "skus": [
                 "Budweiser Premium 500ml Can",
                 "Budweiser Premium 650ml Bottle",
+                "Anheuser-Busch Bud 330ml 6-Pack",
                 "Budweiser 0.0"
             ]
         },
@@ -20,7 +25,45 @@
             "brand": "Corona",
             "skus": [
                 "Corona Extra 330ml Bottle",
-                "Corona 6-Pack"
+                "Corona Extra 6-Pack",
+                "Corona Cero 0.0% 330ml Bottle",
+                "Corona Cero 6-Pack"
+            ]
+        },
+        {
+            "brand": "San Miguel",
+            "skus": [
+                "San Miguel Especial 330ml Bottle",
+                "San Miguel Especial 6-Pack",
+                "San Miguel Crate"
+            ]
+        },
+        {
+            "brand": "Spaten",
+            "aliases": [
+                "Spaten München"
+            ],
+            "skus": [
+                "Spaten Münchner Hell 500ml Bottle",
+                "Spaten Münchner Hell 6-Pack"
+            ]
+        },
+        {
+            "brand": "Franziskaner",
+            "skus": [
+                "Franziskaner Weissbier 500ml Bottle",
+                "Franziskaner Weissbier 6-Pack"
+            ]
+        },
+        {
+            "brand": "Beck's",
+            "aliases": [
+                "Beck's Ice"
+            ],
+            "skus": [
+                "Beck's Pilsner Crate",
+                "Beck's Ice 500ml Can",
+                "Beck's Ice 650ml Bottle"
             ]
         },
         {
@@ -34,13 +77,6 @@
             "brand": "Stella Artois",
             "skus": [
                 "Stella Artois 330ml Bottle"
-            ]
-        },
-        {
-            "brand": "Beck's Ice",
-            "skus": [
-                "Beck's Ice 500ml Can",
-                "Beck's Ice 650ml Bottle"
             ]
         },
         {
@@ -64,7 +100,8 @@
             "skus": [
                 "Heineken Original 330ml",
                 "Heineken 500ml Can",
-                "Heineken Silver"
+                "Heineken Silver",
+                "Heineken Crate"
             ]
         },
         {
@@ -99,6 +136,21 @@
                 "Bira 91 White",
                 "Bira 91 Blonde",
                 "Bira 91 Boom"
+            ]
+        },
+        {
+            "brand": "Berg",
+            "owner": "Berg Brauerei",
+            "skus": [
+                "Berg Original Hell",
+                "Berg Weihnachtsbier"
+            ]
+        },
+        {
+            "brand": "Köstritzer",
+            "owner": "Bitburger Group",
+            "skus": [
+                "Köstritzer Schwarzbier"
             ]
         }
     ],
